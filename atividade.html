@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>📋 Atividade — Projeto de Armazenagem</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="./index.html">
+        <i class="bi bi-arrow-left-circle me-2"></i>Voltar • Aula do Prompt
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav2">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav2" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#enunciado">📝 Enunciado</a></li>
+          <li class="nav-item"><a class="nav-link" href="#passos">🪜 Passos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#calc">📐 Calculadora</a></li>
+          <li class="nav-item"><a class="nav-link" href="#entrega">🎤 Apresentação</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-light border-bottom">
+    <div class="container py-4">
+      <div class="d-flex align-items-start justify-content-between flex-wrap gap-3">
+        <div>
+          <h1 class="h3 fw-bold mb-1">📋 Atividade — Grupos e Projeto (aula anterior)</h1>
+          <p class="text-muted mb-0">
+            Objetivo: definir produtos, estimar estrutura, aplicar cálculo de <b>área útil</b> e apresentar o resultado do grupo.
+          </p>
+        </div>
+        <div class="d-flex gap-2 flex-wrap">
+          <a class="btn btn-outline-primary" href="https://www.mecalux.com.br/manual-de-armazenagem" target="_blank" rel="noopener">
+            <i class="bi bi-book me-2"></i>Mecalux (referência)
+          </a>
+          <a class="btn btn-outline-secondary" href="https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/norma-regulamentadora-no-11-nr-11" target="_blank" rel="noopener">
+            <i class="bi bi-shield-check me-2"></i>NR-11 (portal)
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+
+      <!-- Enunciado -->
+      <section id="enunciado" class="mb-5">
+        <div class="card shadow-sm">
+          <div class="card-body p-4">
+            <h2 class="h4 fw-bold mb-2">📝 Enunciado (o que vocês devem produzir)</h2>
+            <p class="mb-3">
+              Vocês são uma equipe de consultoria logística. Seu cliente precisa de uma proposta de armazenagem.
+              O grupo deve:
+            </p>
+
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="p-3 rounded-3 bg-body-tertiary h-100">
+                  <div class="fw-semibold mb-1">a) Definir tipos de produtos 📦</div>
+                  <ul class="mb-0">
+                    <li>Escolher 1 segmento (ex.: alimentos secos, e-commerce, autopeças, cosméticos, materiais escolares)</li>
+                    <li>Listar 6 a 12 SKUs “macro” (categorias) + unidade de carga (palete/caixa/saco/bobina)</li>
+                    <li>Informar: dimensões médias + peso médio (valores aproximados ok)</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="p-3 rounded-3 bg-body-tertiary h-100">
+                  <div class="fw-semibold mb-1">b) Estimar a estrutura 🏗️</div>
+                  <ul class="mb-0">
+                    <li>Escolher o sistema (porta-paletes, drive-in, flow rack, cantilever, etc.)</li>
+                    <li>Justificar: rotatividade, seletividade, densidade</li>
+                    <li>Definir: equipamento de movimentação e largura de corredor</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="p-3 rounded-3 bg-body-tertiary h-100">
+                  <div class="fw-semibold mb-1">c) Aplicar cálculo de área útil 📐</div>
+                  <ul class="mb-0">
+                    <li>Calcular: Área total, áreas “consumidoras”, Área útil e Aproveitamento (%)</li>
+                    <li>Usar parâmetros coerentes (docas, segurança, fundo, corredores)</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="p-3 rounded-3 bg-body-tertiary h-100">
+                  <div class="fw-semibold mb-1">d) Apresentar 🎤</div>
+                  <ul class="mb-0">
+                    <li>Mostrar o raciocínio (não só o resultado)</li>
+                    <li>Exibir um layout simples (ASCII/descrição)</li>
+                    <li>Fechar com checklist de segurança (NR-11) + riscos</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="alert alert-info mt-4 mb-0">
+              <i class="bi bi-lightbulb me-2"></i>
+              Não existe “um único certo”. O ponto é: <b>coerência técnica</b> + <b>cálculo explicável</b>.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Passos -->
+      <section id="passos" class="mb-5">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="card shadow-sm">
+              <div class="card-body p-4">
+                <h2 class="h4 fw-bold mb-3">🪜 Passo a passo (o grupo faz em ordem)</h2>
+
+                <ol class="steps mb-0">
+                  <li>
+                    <b>Escolha o contexto</b> (segmento + tipo de operação): armazenagem, distribuição, cross-docking?
+                  </li>
+                  <li>
+                    <b>Defina produtos e unidade de carga</b>: palete PBR? caixas? sacaria? bobinas?
+                  </li>
+                  <li>
+                    <b>Defina rotatividade</b> (ABC): o que gira muito fica mais acessível.
+                  </li>
+                  <li>
+                    <b>Escolha o sistema</b> (Mecalux como referência) e justifique em 5 linhas.
+                  </li>
+                  <li>
+                    <b>Escolha equipamentos</b> (transpaleteira, empilhadeira) e defina a <b>largura do corredor</b>.
+                  </li>
+                  <li>
+                    <b>Calcule área útil</b> (use a calculadora abaixo para conferir).
+                  </li>
+                  <li>
+                    <b>Desenhe o layout</b> (ASCII): recebimento → armazenagem → expedição.
+                  </li>
+                  <li>
+                    <b>Checklist NR-11</b>: afastamentos, corredores, saídas, piso, sinalização.
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="card shadow-sm h-100">
+              <div class="card-body p-4">
+                <h3 class="h6 fw-bold mb-2">✅ Checklist do grupo (marquem e vejam o progresso)</h3>
+
+                <div class="vstack gap-2" id="checklistAtividade">
+                  <label class="form-check">
+                    <input class="form-check-input" type="checkbox" data-ck="produtos">
+                    <span class="form-check-label">Produtos definidos (6–12 SKUs macro)</span>
+                  </label>
+                  <label class="form-check">
+                    <input class="form-check-input" type="checkbox" data-ck="unidade">
+                    <span class="form-check-label">Unidade de carga + dimensões + peso</span>
+                  </label>
+                  <label class="form-check">
+                    <input class="form-check-input" type="checkbox" data-ck="sistema">
+                    <span class="form-check-label">Sistema escolhido + justificativa técnica</span>
+                  </label>
+                  <label class="form-check">
+                    <input class="form-check-input" type="checkbox" data-ck="equip">
+                    <span class="form-check-label">Equipamento + largura do corredor</span>
+                  </label>
+                  <label class="form-check">
+                    <input class="form-check-input" type="checkbox" data-ck="calculo">
+                    <span class="form-check-label">Cálculo de área útil + aproveitamento (%)</span>
+                  </label>
+                  <label class="form-check">
+                    <input class="form-check-input" type="checkbox" data-ck="layout">
+                    <span class="form-check-label">Layout ASCII + fluxo operacional</span>
+                  </label>
+                  <label class="form-check">
+                    <input class="form-check-input" type="checkbox" data-ck="nr11">
+                    <span class="form-check-label">Checklist NR-11 (segurança)</span>
+                  </label>
+                </div>
+
+                <div class="mt-3">
+                  <div class="d-flex justify-content-between small text-muted mb-1">
+                    <span>Progresso</span>
+                    <span id="pctTxt">0%</span>
+                  </div>
+                  <div class="progress" role="progressbar" aria-label="progresso">
+                    <div id="pctBar" class="progress-bar" style="width: 0%"></div>
+                  </div>
+                </div>
+
+                <hr class="my-4"/>
+
+                <div class="alert alert-warning mb-0">
+                  <i class="bi bi-exclamation-triangle me-2"></i>
+                  Se o grupo travar: definam primeiro <b>corredor</b> e <b>zonas</b>. Depois refinam números.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Calculator -->
+      <section id="calc" class="mb-5">
+        <div class="card shadow-sm">
+          <div class="card-body p-4">
+            <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2">
+              <h2 class="h4 fw-bold mb-0">📐 Calculadora didática — Área útil e aproveitamento</h2>
+              <div class="d-flex gap-2 flex-wrap">
+                <button class="btn btn-outline-secondary" id="btnPreset">
+                  <i class="bi bi-sliders me-2"></i>Exemplo rápido
+                </button>
+                <button class="btn btn-primary" id="btnCalcularArea">
+                  <i class="bi bi-calculator me-2"></i>Calcular
+                </button>
+              </div>
+            </div>
+
+            <p class="text-muted mb-4">
+              Preencha em metros. Estes valores são <b>parâmetros didáticos</b> (ajustem conforme operação/equipamento).
+            </p>
+
+            <div class="row g-3">
+              <div class="col-md-4">
+                <label class="form-label fw-semibold">Comprimento (m)</label>
+                <input id="c" type="number" class="form-control" min="0" step="0.01" placeholder="Ex.: 40" />
+              </div>
+              <div class="col-md-4">
+                <label class="form-label fw-semibold">Largura (m)</label>
+                <input id="l" type="number" class="form-control" min="0" step="0.01" placeholder="Ex.: 20" />
+              </div>
+              <div class="col-md-4">
+                <label class="form-label fw-semibold">Prof. recebimento (m)</label>
+                <input id="prec" type="number" class="form-control" min="0" step="0.01" value="6" />
+              </div>
+
+              <div class="col-md-4">
+                <label class="form-label fw-semibold">Prof. expedição (m)</label>
+                <input id="pexp" type="number" class="form-control" min="0" step="0.01" value="4" />
+              </div>
+              <div class="col-md-4">
+                <label class="form-label fw-semibold">Segurança lateral (m)</label>
+                <input id="seg" type="number" class="form-control" min="0" step="0.01" value="0.5" />
+              </div>
+              <div class="col-md-4">
+                <label class="form-label fw-semibold">Área de fundo (prof.) (m)</label>
+                <input id="pfundo" type="number" class="form-control" min="0" step="0.01" value="2" />
+              </div>
+
+              <div class="col-md-4">
+                <label class="form-label fw-semibold">Largura do corredor (m)</label>
+                <input id="cor" type="number" class="form-control" min="0" step="0.01" value="2.7" />
+                <div class="form-text">Ex.: retrátil ~2,7m; contrabalançada ~3,3m</div>
+              </div>
+              <div class="col-md-4">
+                <label class="form-label fw-semibold">Qtd. de corredores</label>
+                <input id="qcor" type="number" class="form-control" min="0" step="1" value="4" />
+              </div>
+              <div class="col-md-4">
+                <label class="form-label fw-semibold">Observação do grupo</label>
+                <input id="obs" class="form-control" placeholder="Ex.: operação FIFO, 2 docas, picking por caixa" />
+              </div>
+            </div>
+
+            <hr class="my-4"/>
+
+            <div class="row g-4">
+              <div class="col-lg-6">
+                <h3 class="h6 fw-bold mb-2">🧮 Resultados</h3>
+                <div class="table-responsive">
+                  <table class="table table-sm align-middle">
+                    <tbody>
+                      <tr><td>Área total</td><td class="text-end" id="rTotal">—</td></tr>
+                      <tr><td>Área recebimento</td><td class="text-end" id="rRec">—</td></tr>
+                      <tr><td>Área expedição</td><td class="text-end" id="rExp">—</td></tr>
+                      <tr><td>Segurança lateral (2 lados)</td><td class="text-end" id="rSeg">—</td></tr>
+                      <tr><td>Área de fundo</td><td class="text-end" id="rFundo">—</td></tr>
+                      <tr><td>Área de corredores</td><td class="text-end" id="rCor">—</td></tr>
+                      <tr class="table-success fw-semibold"><td>Área útil</td><td class="text-end" id="rUtil">—</td></tr>
+                      <tr class="table-primary fw-semibold"><td>Aproveitamento</td><td class="text-end" id="rAprov">—</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <div class="alert alert-secondary mb-0">
+                  <i class="bi bi-info-circle me-2"></i>
+                  Meta didática de aproveitamento: <b>65% a 75%</b> (pode variar conforme operação).
+                </div>
+              </div>
+
+              <div class="col-lg-6">
+                <h3 class="h6 fw-bold mb-2">🗺️ Layout ASCII (modelo para o grupo adaptar)</h3>
+                <pre class="prompt-box" id="asciiLayout">========================================
+|  RECEBIMENTO (prec m)                  |
+|  [D1] [D2] Docas / Conferência         |
+|----------------------------------------|
+| S |  ESTANTES / SISTEMA  | C | ... | S |
+| E |  (armazenagem)       | O |     | E |
+| G |                      | R |     | G |
+| 0,5m  corredores         |    ...  0,5m|
+|----------------------------------------|
+|         FUNDO (pfundo m)               |
+========================================
+| EXPEDIÇÃO (pexp m)                      |
+| [D3] Carregamento / Staging            |
+========================================
+Legenda: S=Segurança | C=Corredor | D=Doca</pre>
+
+                <div class="d-flex gap-2 flex-wrap">
+                  <button class="btn btn-outline-primary" id="btnCopiarAscii">
+                    <i class="bi bi-clipboard me-2"></i>Copiar layout
+                  </button>
+                  <button class="btn btn-outline-success" id="btnBaixarResumo">
+                    <i class="bi bi-download me-2"></i>Baixar resumo (.txt)
+                  </button>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Presentation -->
+      <section id="entrega" class="mb-5">
+        <div class="card shadow-sm">
+          <div class="card-body p-4">
+            <h2 class="h4 fw-bold mb-2">🎤 Apresentação do grupo (3–5 minutos)</h2>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="p-3 rounded-3 bg-body-tertiary h-100">
+                  <div class="fw-semibold mb-1">O que mostrar (ordem sugerida)</div>
+                  <ol class="mb-0">
+                    <li>Segmento + produtos + unidade de carga</li>
+                    <li>Sistema escolhido + justificativa</li>
+                    <li>Equipamentos + corredor</li>
+                    <li>Cálculo de área útil (tabela)</li>
+                    <li>Layout ASCII + fluxo</li>
+                    <li>Checklist NR-11 + riscos</li>
+                  </ol>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="p-3 rounded-3 bg-body-tertiary h-100">
+                  <div class="fw-semibold mb-1">Checklist NR-11 (mínimo)</div>
+                  <ul class="mb-0">
+                    <li>Afastamento das paredes (segurança)</li>
+                    <li>Corredores de pedestres e emergência</li>
+                    <li>Sem obstrução de saídas/extintores</li>
+                    <li>Piso em condição segura (sem risco evidente)</li>
+                    <li>Sinalização e circulação organizada</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="alert alert-success mt-4 mb-0">
+              <i class="bi bi-stars me-2"></i>
+              Dica final: “Projeto bom” = <b>coerência + justificativa + cálculo simples</b> + layout que explica o fluxo.
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="py-4 border-top">
+    <div class="container small text-muted d-flex justify-content-between flex-wrap gap-2">
+      <span>📋 Atividade • Projeto de Armazenagem</span>
+      <span>Feito com Bootstrap + JS 😄</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>📦 Projeto de Armazenagem com IA — Aula</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="./index.html">
+        <i class="bi bi-box-seam me-2"></i>Prompt de Armazenagem (didático)
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#estrutura">🧩 Estrutura</a></li>
+          <li class="nav-item"><a class="nav-link" href="#desafio">🏁 Desafio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ferramentas">🧠 IAs grátis</a></li>
+          <li class="nav-item"><a class="nav-link" href="#canvas">🧾 Prompt Canvas</a></li>
+          <li class="nav-item"><a class="nav-link" href="./atividade.html">📋 Atividade (aula anterior)</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero-gradient text-white">
+    <div class="container py-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <span class="badge bg-light text-primary mb-3">
+            <i class="bi bi-mortarboard me-1"></i> Aula prática • Logística • Armazenagem
+          </span>
+          <h1 class="display-6 fw-bold mb-3">
+            📦 Como criar prompts “profissionais” para resolver problemas logísticos
+          </h1>
+          <p class="lead mb-4 opacity-90">
+            Vamos estudar o seu modelo de prompt (consultor de armazenagem), entender <b>por que ele funciona</b>
+            e depois criar <b>2 prompts</b> (tema livre) para qualquer IA.
+          </p>
+
+          <div class="d-flex gap-2 flex-wrap">
+            <a class="btn btn-light btn-lg" href="#estrutura">
+              <i class="bi bi-diagram-3 me-2"></i>Ver a estrutura do prompt
+            </a>
+            <a class="btn btn-outline-light btn-lg" href="#desafio">
+              <i class="bi bi-flag me-2"></i>Ir para o desafio
+            </a>
+          </div>
+
+          <p class="small mt-3 mb-0 opacity-75">
+            Dica: este material foi feito para você projetar em sala e os grupos usarem no celular/notebook.
+          </p>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="card glass-card border-0 shadow-lg">
+            <div class="card-body p-4">
+              <h2 class="h5 fw-bold mb-3">🎯 Objetivo da aula</h2>
+              <ul class="list-checked mb-0">
+                <li>Entender o “DNA” de um prompt bem estruturado</li>
+                <li>Praticar coleta de requisitos (perguntas certas)</li>
+                <li>Transformar dados em saída profissional (relatório, cálculos, layout)</li>
+                <li>Criar 2 prompts aplicáveis em problemas reais</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+
+      <!-- What is the prompt -->
+      <section class="mb-5">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body p-4">
+                <h3 class="h5 fw-bold"><i class="bi bi-person-badge me-2 text-primary"></i>Identidade</h3>
+                <p class="mb-0">
+                  O prompt define <b>quem é a IA</b> (consultor especialista) e qual é a <b>entrega final</b>.
+                  Isso reduz respostas genéricas e aumenta a consistência.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body p-4">
+                <h3 class="h5 fw-bold"><i class="bi bi-list-check me-2 text-primary"></i>Metodologia</h3>
+                <p class="mb-0">
+                  Divide a conversa em <b>fases</b>: levantar dados → calcular → escolher sistema → desenhar layout → entregar relatório.
+                  Isso cria um “roteiro” de consultoria.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body p-4">
+                <h3 class="h5 fw-bold"><i class="bi bi-shield-check me-2 text-primary"></i>Conformidade</h3>
+                <p class="mb-0">
+                  Inclui checagens de segurança (ex.: NR-11) e boas práticas.
+                  Isso dá <b>segurança técnica</b> e evita “projeto bonito porém inseguro”.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Structure -->
+      <section id="estrutura" class="mb-5">
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+          <h2 class="h3 fw-bold mb-0">🧩 Estrutura do seu prompt (o que NÃO pode faltar)</h2>
+          <a class="btn btn-outline-primary" href="./atividade.html">
+            <i class="bi bi-clipboard-check me-2"></i>Ver atividade anterior
+          </a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="accordion shadow-sm" id="acc">
+              <!-- Fase 1 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#c1">
+                    ✅ Fase 1 — Levantamento (perguntas certas)
+                  </button>
+                </h2>
+                <div id="c1" class="accordion-collapse collapse show" data-bs-parent="#acc">
+                  <div class="accordion-body">
+                    <p class="mb-2">
+                      Aqui você “puxa” os requisitos do cliente com perguntas objetivas.
+                    </p>
+                    <ul class="mb-0">
+                      <li><b>Espaço</b>: dimensões, piso, pé-direito, obstáculos</li>
+                      <li><b>Produtos</b>: unidade de carga, palete, dimensões, peso, condições especiais</li>
+                      <li><b>Volume/rotatividade</b>: posições, ABC, entradas/saídas, sazonalidade</li>
+                      <li><b>Fluxo</b>: FIFO/LIFO/FEFO, picking, docas</li>
+                      <li><b>Equipamentos</b>: tipo e impacto na largura dos corredores</li>
+                    </ul>
+                    <div class="alert alert-info mt-3 mb-0">
+                      <i class="bi bi-lightbulb me-2"></i>
+                      <b>Por que isso importa?</b> Sem bons dados, todo cálculo e layout viram “chute”.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Fase 2 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#c2">
+                    📐 Fase 2 — Cálculos (área útil e capacidade)
+                  </button>
+                </h2>
+                <div id="c2" class="accordion-collapse collapse" data-bs-parent="#acc">
+                  <div class="accordion-body">
+                    <ul class="mb-2">
+                      <li>Área total (C × L)</li>
+                      <li>Áreas “consumidoras”: recebimento/expedição, segurança, fundo, corredores</li>
+                      <li><b>Área útil</b> e <b>aproveitamento (%)</b></li>
+                      <li>Capacidade por módulo/nível e verificações de altura</li>
+                    </ul>
+                    <div class="alert alert-warning mb-0">
+                      <i class="bi bi-exclamation-triangle me-2"></i>
+                      A largura do corredor muda tudo. Corredor errado = gargalo ou acidente.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Fase 3 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#c3">
+                    🏗️ Fase 3 — Escolha do sistema (Mecalux + lógica)
+                  </button>
+                </h2>
+                <div id="c3" class="accordion-collapse collapse" data-bs-parent="#acc">
+                  <div class="accordion-body">
+                    <p class="mb-2">
+                      Você conecta o tipo de operação ao sistema:
+                    </p>
+                    <ul class="mb-0">
+                      <li><b>Porta-paletes</b>: seletividade alta (muitos SKUs)</li>
+                      <li><b>Drive-in / Push-back</b>: densidade maior (menos SKUs)</li>
+                      <li><b>Dinâmico / Flow</b>: quando FIFO/validade manda</li>
+                      <li><b>Cantilever</b>: cargas longas/irregulares</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Fase 4 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#c4">
+                    🗺️ Fase 4 — Layout (zonas + desenho ASCII)
+                  </button>
+                </h2>
+                <div id="c4" class="accordion-collapse collapse" data-bs-parent="#acc">
+                  <div class="accordion-body">
+                    <ul class="mb-2">
+                      <li>Separar zonas: recebimento → armazenagem → picking → expedição</li>
+                      <li>Áreas de apoio: pedestres, recarga, escritório, emergência</li>
+                      <li>Representar com ASCII ou descrição objetiva</li>
+                    </ul>
+                    <div class="small text-muted">
+                      Dica: layout “bonito” não basta — precisa explicar o <b>fluxo operacional</b>.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Fase 5 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#c5">
+                    🧾 Fase 5 — Entrega (relatório técnico completo)
+                  </button>
+                </h2>
+                <div id="c5" class="accordion-collapse collapse" data-bs-parent="#acc">
+                  <div class="accordion-body">
+                    <ul class="mb-0">
+                      <li>Dados do projeto</li>
+                      <li>Memorial de cálculo (tabelas com fórmulas)</li>
+                      <li>Sistema especificado + justificativa técnica</li>
+                      <li>Equipamentos recomendados</li>
+                      <li>Checklist NR-11</li>
+                      <li>Recomendações e cronograma</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Why it works -->
+          <div class="col-lg-5">
+            <div class="card shadow-sm h-100">
+              <div class="card-body p-4">
+                <h3 class="h5 fw-bold mb-3">💡 Por que esse modelo “puxa” respostas melhores?</h3>
+
+                <div class="table-responsive">
+                  <table class="table table-sm align-middle mb-0">
+                    <thead>
+                      <tr>
+                        <th>Parte do prompt</th>
+                        <th>O que ganha</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><span class="badge text-bg-primary">Identidade</span></td>
+                        <td>Tom profissional e foco na entrega</td>
+                      </tr>
+                      <tr>
+                        <td><span class="badge text-bg-primary">Fases</span></td>
+                        <td>Processo previsível (menos “bagunça”)</td>
+                      </tr>
+                      <tr>
+                        <td><span class="badge text-bg-primary">Fórmulas</span></td>
+                        <td>Resultado verificável (não “achismo”)</td>
+                      </tr>
+                      <tr>
+                        <td><span class="badge text-bg-primary">Critérios</span></td>
+                        <td>Decisão técnica justificável</td>
+                      </tr>
+                      <tr>
+                        <td><span class="badge text-bg-primary">Checklist</span></td>
+                        <td>Segurança e conformidade</td>
+                      </tr>
+                      <tr>
+                        <td><span class="badge text-bg-primary">Formato final</span></td>
+                        <td>Saída “pronta pra entregar”</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <hr class="my-4">
+
+                <div class="alert alert-success mb-0">
+                  <i class="bi bi-stars me-2"></i>
+                  <b>Tradução:</b> você transformou “conversa com IA” em <b>roteiro de consultoria</b>.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Challenge -->
+      <section id="desafio" class="mb-5">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="card shadow-sm">
+              <div class="card-body p-4">
+                <h2 class="h3 fw-bold mb-2">🏁 Desafio da aula: criar 2 prompts (tema livre)</h2>
+                <p class="text-muted mb-3">
+                  Em grupo, criem <b>2 prompts</b> no mesmo “molde” do consultor de armazenagem — mas para <b>outros problemas logísticos</b>.
+                </p>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <div class="p-3 rounded-3 bg-body-tertiary h-100">
+                      <h3 class="h6 fw-bold mb-2">✅ Prompt 1 (obrigatório)</h3>
+                      <ul class="mb-0">
+                        <li>Um problema de <b>estoque</b> (ex.: reposição, ruptura, acuracidade, inventário)</li>
+                        <li>Deve ter: perguntas + cálculos + entrega final</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="p-3 rounded-3 bg-body-tertiary h-100">
+                      <h3 class="h6 fw-bold mb-2">✅ Prompt 2 (obrigatório)</h3>
+                      <ul class="mb-0">
+                        <li>Um problema de <b>transporte</b> ou <b>processos</b> (ex.: roteirização, SLA, lead time, gargalos)</li>
+                        <li>Deve ter: método em fases + checklist final</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="alert alert-info mt-4">
+                  <i class="bi bi-clipboard2-check me-2"></i>
+                  <b>Entrega do grupo:</b> colar os 2 prompts (texto) + explicar em 1 minuto “como o prompt funciona”.
+                </div>
+
+                <h3 class="h6 fw-bold mt-4 mb-2">📌 Regras rápidas (para pontuar melhor)</h3>
+                <ul class="mb-0">
+                  <li>Uma pergunta por vez (coleta organizada)</li>
+                  <li>Guardar respostas em “variáveis” (ex.: {largura_corredor})</li>
+                  <li>Explicar rapidamente <b>por que</b> pergunta cada coisa</li>
+                  <li>Definir uma saída final clara (tabela, checklist, plano de ação, relatório)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="card shadow-sm h-100">
+              <div class="card-body p-4">
+                <h3 class="h5 fw-bold mb-3">🧪 Temas (se quiser escolher rápido)</h3>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="badge rounded-pill text-bg-secondary">📊 Curva ABC + reposição</span>
+                  <span class="badge rounded-pill text-bg-secondary">⏱️ Lead time de fornecedor</span>
+                  <span class="badge rounded-pill text-bg-secondary">🚚 Roteirização urbana</span>
+                  <span class="badge rounded-pill text-bg-secondary">✅ OTIF / SLA de entregas</span>
+                  <span class="badge rounded-pill text-bg-secondary">🧾 Padronização (SOP)</span>
+                  <span class="badge rounded-pill text-bg-secondary">🔎 Auditoria de inventário</span>
+                  <span class="badge rounded-pill text-bg-secondary">🏷️ Endereçamento + WMS</span>
+                </div>
+
+                <hr class="my-4" />
+
+                <h3 class="h6 fw-bold mb-2">🏆 Critérios de avaliação (rubrica)</h3>
+                <ul class="mb-0">
+                  <li><b>Clareza</b>: dá pra seguir sem dúvidas?</li>
+                  <li><b>Completude</b>: coleta → análise → entrega</li>
+                  <li><b>Critérios técnicos</b>: decisões justificadas</li>
+                  <li><b>Aplicabilidade</b>: parece “vida real”?</li>
+                  <li><b>Formato</b>: entrega final bem estruturada</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tools -->
+      <section id="ferramentas" class="mb-5">
+        <h2 class="h3 fw-bold mb-3">🧠 Ferramentas e IAs gratuitas (com links)</h2>
+        <p class="text-muted mb-4">
+          Vocês podem usar qualquer uma. O que importa é o <b>prompt bem montado</b>.
+        </p>
+
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100">
+              <div class="card-body p-4">
+                <h3 class="h6 fw-bold"><i class="bi bi-chat-dots me-2 text-primary"></i>ChatGPT (Free)</h3>
+                <p class="small text-muted mb-3">Bom para estruturar perguntas, relatórios e checklists.</p>
+                <a class="btn btn-outline-primary w-100" href="https://chatgpt.com/" target="_blank" rel="noopener">
+                  Abrir
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100">
+              <div class="card-body p-4">
+                <h3 class="h6 fw-bold"><i class="bi bi-google me-2 text-primary"></i>Google Gemini</h3>
+                <p class="small text-muted mb-3">Útil para brainstorm e organização por tópicos.</p>
+                <a class="btn btn-outline-primary w-100" href="https://gemini.google.com/" target="_blank" rel="noopener">
+                  Abrir
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100">
+              <div class="card-body p-4">
+                <h3 class="h6 fw-bold"><i class="bi bi-microsoft me-2 text-primary"></i>Microsoft Copilot</h3>
+                <p class="small text-muted mb-3">Bom para escrever e revisar textos “corporativos”.</p>
+                <a class="btn btn-outline-primary w-100" href="https://copilot.microsoft.com/" target="_blank" rel="noopener">
+                  Abrir
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100">
+              <div class="card-body p-4">
+                <h3 class="h6 fw-bold"><i class="bi bi-search me-2 text-primary"></i>Perplexity</h3>
+                <p class="small text-muted mb-3">Bom para pesquisar e citar fontes rapidamente.</p>
+                <a class="btn btn-outline-primary w-100" href="https://www.perplexity.ai/" target="_blank" rel="noopener">
+                  Abrir
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100">
+              <div class="card-body p-4">
+                <h3 class="h6 fw-bold"><i class="bi bi-github me-2 text-primary"></i>HuggingChat</h3>
+                <p class="small text-muted mb-3">Chat com modelos open-source (varia por disponibilidade).</p>
+                <a class="btn btn-outline-primary w-100" href="https://huggingface.co/chat/" target="_blank" rel="noopener">
+                  Abrir
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100">
+              <div class="card-body p-4">
+                <h3 class="h6 fw-bold"><i class="bi bi-book me-2 text-primary"></i>Referência Mecalux</h3>
+                <p class="small text-muted mb-3">Base para justificar escolha do sistema de armazenagem.</p>
+                <a class="btn btn-outline-primary w-100" href="https://www.mecalux.com.br/manual-de-armazenagem" target="_blank" rel="noopener">
+                  Abrir
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="alert alert-secondary mt-4 mb-0">
+          <i class="bi bi-info-circle me-2"></i>
+          Observação: planos/limites podem mudar. Se travar, use outra IA e siga o mesmo molde.
+        </div>
+      </section>
+
+      <!-- Prompt Canvas -->
+      <section id="canvas" class="mb-5">
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+          <h2 class="h3 fw-bold mb-0">🧾 Prompt Canvas (gerador de prompt do grupo)</h2>
+          <div class="d-flex gap-2 flex-wrap">
+            <button class="btn btn-outline-secondary" id="btnDemo">
+              <i class="bi bi-magic me-2"></i>Preencher exemplo
+            </button>
+            <button class="btn btn-primary" id="btnGerar">
+              <i class="bi bi-gear-wide-connected me-2"></i>Gerar prompt
+            </button>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="card shadow-sm">
+              <div class="card-body p-4">
+                <h3 class="h6 fw-bold mb-3">🧱 Preencha os blocos (em grupo)</h3>
+
+                <div class="mb-3">
+                  <label class="form-label fw-semibold">1) Tema do problema (título)</label>
+                  <input id="tema" class="form-control" placeholder="Ex.: Consultor de Reposição Contínua (Estoque)" />
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label fw-semibold">2) Objetivo final (entrega)</label>
+                  <textarea id="objetivo" class="form-control" rows="3"
+                    placeholder="Ex.: gerar cálculo de estoque de segurança + plano de reposição + checklist de riscos."></textarea>
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label fw-semibold">3) Perguntas obrigatórias (coleta)</label>
+                  <textarea id="perguntas" class="form-control" rows="4"
+                    placeholder="Liste perguntas em tópicos (uma por vez). Ex.: demanda diária, lead time, variabilidade, nível de serviço..."></textarea>
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label fw-semibold">4) Cálculos/decisões (o que a IA deve calcular)</label>
+                  <textarea id="calculos" class="form-control" rows="4"
+                    placeholder="Ex.: média, desvio padrão, percentil, ponto de pedido, capacidade, aproveitamento, custos..."></textarea>
+                </div>
+
+                <div class="mb-0">
+                  <label class="form-label fw-semibold">5) Formato de saída</label>
+                  <select id="saida" class="form-select">
+                    <option value="Relatório técnico com seções + tabelas + checklist final">Relatório técnico + tabelas + checklist</option>
+                    <option value="Plano de ação (5W2H) + indicadores + recomendações">Plano de ação (5W2H) + indicadores</option>
+                    <option value="Checklist operacional + SOP resumido + pontos de atenção">Checklist + SOP + riscos</option>
+                    <option value="Dashboard textual (cards/KPIs) + conclusões">Dashboard textual (cards/KPIs)</option>
+                  </select>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="card shadow-sm">
+              <div class="card-body p-4">
+                <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2">
+                  <h3 class="h6 fw-bold mb-0">📄 Prompt gerado</h3>
+                  <div class="d-flex gap-2">
+                    <button class="btn btn-outline-primary btn-sm" id="btnCopiar">
+                      <i class="bi bi-clipboard me-1"></i>Copiar
+                    </button>
+                    <button class="btn btn-outline-success btn-sm" id="btnBaixar">
+                      <i class="bi bi-download me-1"></i>Baixar .txt
+                    </button>
+                  </div>
+                </div>
+                <p class="small text-muted">
+                  Cole isso na IA escolhida e siga respondendo às perguntas.
+                </p>
+                <pre id="saidaPrompt" class="prompt-box mb-0">Clique em “Gerar prompt” 👆</pre>
+              </div>
+            </div>
+
+            <div class="card shadow-sm mt-4">
+              <div class="card-body p-4">
+                <h3 class="h6 fw-bold mb-2">✅ Checklist rápido antes de entregar</h3>
+                <div class="row g-2">
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="ck1">
+                      <label class="form-check-label" for="ck1">Tem identidade e objetivo claro?</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="ck2">
+                      <label class="form-check-label" for="ck2">Perguntas em etapas (uma por vez)?</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="ck3">
+                      <label class="form-check-label" for="ck3">Tem cálculos/decisões verificáveis?</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="ck4">
+                      <label class="form-check-label" for="ck4">A saída final é estruturada (tabela/checklist)?</label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <section class="pt-2">
+        <div class="p-4 rounded-3 bg-body-tertiary">
+          <div class="d-flex justify-content-between flex-wrap gap-2">
+            <div>
+              <div class="fw-semibold">📌 Próximo passo</div>
+              <div class="text-muted small">
+                Abram a página de <b>Atividade</b>, escolham o tipo de produto e usem a calculadora de área útil.
+              </div>
+            </div>
+            <a class="btn btn-primary" href="./atividade.html">
+              <i class="bi bi-arrow-right-circle me-2"></i>Ir para atividade
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="py-4 border-top">
+    <div class="container small text-muted d-flex justify-content-between flex-wrap gap-2">
+      <span>Feito para aula • 📦 Armazenagem + IA</span>
+      <span>Bootstrap + JS • emojis liberados 😄</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

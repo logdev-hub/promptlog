@@ -1,0 +1,59 @@
+:root{
+  --radius: 18px;
+}
+
+.hero-gradient{
+  background: radial-gradient(1200px 600px at 15% 10%, rgba(255,255,255,.22), transparent 55%),
+              radial-gradient(900px 500px at 85% 30%, rgba(255,255,255,.18), transparent 55%),
+              linear-gradient(135deg, #0d6efd, #1b3f91);
+}
+
+.glass-card{
+  background: rgba(255,255,255,.12);
+  color: #fff;
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius);
+}
+
+.prompt-box{
+  border-radius: var(--radius);
+  border: 1px solid rgba(0,0,0,.12);
+  background: #0b1220;
+  color: #e9f1ff;
+  padding: 14px;
+  font-size: 0.95rem;
+  line-height: 1.35rem;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+.list-checked{
+  list-style: none;
+  padding-left: 0;
+}
+.list-checked li{
+  padding-left: 28px;
+  position: relative;
+  margin: 10px 0;
+}
+.list-checked li::before{
+  content: "✅";
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.steps{
+  padding-left: 18px;
+}
+.steps li{
+  margin-bottom: 10px;
+}
+
+.card{
+  border-radius: var(--radius);
+}
+
+.badge{
+  letter-spacing: .2px;
+}
